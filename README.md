@@ -33,7 +33,7 @@ I publish and organize this independent work under the **AgenticCore** name, whi
 
 <table width="100%">
 <tr>
-<td width="1000">
+<td>
 <h3><img src="./assets/readme/document.svg" width="32" height="32" alt=""> DocuMind AI</h3>
 <p>My primary RAG / AI knowledge-system build.</p>
 <p>It explores:</p>
