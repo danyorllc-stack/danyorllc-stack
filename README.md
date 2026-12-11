@@ -14,7 +14,7 @@ I build independent AI systems around document ingestion, retrieval, source-grou
 
 I publish and organize this independent work under the **AgenticCore** name, which I use as a personal technical brand.
 
-> DocuMind and LeadCore are independent technical/product builds, not client deployments.
+> DocuMind is an independent technical/product build, not a client deployment.
 
 <br>
 
@@ -36,24 +36,7 @@ I publish and organize this independent work under the **AgenticCore** name, whi
   <li>authentication/security boundaries</li>
   <li>evaluation and observability</li>
 </ul>
-<p><img src="./assets/readme/repository.svg" width="20" height="20" alt=""> <a href="https://github.com/danyorllc-stack/documind-ai"><strong>Repository</strong></a> · <img src="./assets/readme/external.svg" width="20" height="20" alt=""> <a href="https://documind.agenticcore.tech"><strong>Live demo</strong></a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="1000">
-<h3><img src="./assets/readme/workflow.svg" width="32" height="32" alt=""> LeadCore AI</h3>
-<p>Secondary AI workflow proof demonstrating:</p>
-<ul>
-  <li>embeddable conversational workflows</li>
-  <li>structured information extraction</li>
-  <li>deterministic lead scoring</li>
-  <li>multi-tenant workspaces</li>
-  <li>email/webhook routing</li>
-</ul>
-<p><img src="./assets/readme/repository.svg" width="20" height="20" alt=""> <a href="https://github.com/danyorllc-stack/leadcore-ai"><strong>Repository</strong></a> · <img src="./assets/readme/external.svg" width="20" height="20" alt=""> <a href="https://leadcore.agenticcore.tech"><strong>Live demo</strong></a></p>
+<p><img src="./assets/readme/repository.svg" width="20" height="20" alt=""> <a href="https://github.com/danyorllc-stack/documind-ai"><strong>Repository</strong></a> · <img src="./assets/readme/external.svg" width="20" height="20" alt=""> <a href="https://trydocumind.dev"><strong>Live demo</strong></a></p>
 </td>
 </tr>
 </table>
