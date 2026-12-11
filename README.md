@@ -8,6 +8,17 @@
   <strong>AI Systems Engineer focused on RAG &amp; AI Knowledge Systems for B2B SaaS.</strong>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/TanStack_Start-000000?style=for-the-badge&logo=tanstack&logoColor=white" alt="TanStack Start">
+  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers">
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase">
+  <img src="https://img.shields.io/badge/PostgreSQL%20%2B%20pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL + pgvector">
+  <img src="https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white" alt="Hono">
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zod">
+</p>
+
 <br>
 
 I build independent AI systems around document ingestion, retrieval, source-grounded answers, multi-tenant boundaries, evaluation, observability, and supporting AI workflows.
@@ -36,6 +47,7 @@ I publish and organize this independent work under the **AgenticCore** name, whi
   <li>authentication/security boundaries</li>
   <li>evaluation and observability</li>
 </ul>
+<p>Stack: TypeScript, React, TanStack Start, Cloudflare Workers, Supabase Postgres + pgvector, Groq primary with Gemini failover.</p>
 <p><img src="./assets/readme/repository.svg" width="20" height="20" alt=""> <a href="https://github.com/danyorllc-stack/documind-ai"><strong>Repository</strong></a> · <img src="./assets/readme/external.svg" width="20" height="20" alt=""> <a href="https://trydocumind.dev"><strong>Live demo</strong></a></p>
 </td>
 </tr>
@@ -75,3 +87,5 @@ I publish and organize this independent work under the **AgenticCore** name, whi
 <img src="./assets/readme/globe.svg" width="24" height="24" alt=""> **Portfolio:** [agenticcore.tech](https://agenticcore.tech/)
 
 <img src="./assets/readme/linkedin.svg" width="24" height="24" alt=""> **LinkedIn:** [linkedin.com/in/daniyal-agenticcore](https://www.linkedin.com/in/daniyal-agenticcore)
+
+<img src="./assets/readme/external.svg" width="24" height="24" alt=""> **Live demo:** [trydocumind.dev](https://trydocumind.dev)
