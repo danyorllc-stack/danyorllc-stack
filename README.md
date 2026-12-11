@@ -74,4 +74,4 @@ I publish and organize this independent work under the **AgenticCore** name, whi
 
 <img src="./assets/readme/globe.svg" width="24" height="24" alt=""> **Portfolio:** [agenticcore.tech](https://agenticcore.tech/)
 
-<img src="./assets/readme/linkedin.svg" width="24" height="24" alt=""> **LinkedIn:** [linkedin.com/in/daniyal-agenticcore](https://www.linkedin.com/in/daniyal-agenticcore/)
+<img src="./assets/readme/linkedin.svg" width="24" height="24" alt=""> **LinkedIn:** [linkedin.com/in/daniyal-agenticcore](https://www.linkedin.com/in/daniyal-agenticcore)
